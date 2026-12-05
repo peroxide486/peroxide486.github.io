@@ -16,15 +16,21 @@ import { plumeTheme } from 'vuepress-theme-plume'
 export default defineUserConfig({
   base: '/',
   lang: 'zh-CN',
-  title: 'My Vuepress Site',
+  title: '凉茶的温柔小窝',
   description: '',
 
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: 'https://theme-plume.vuejs.press/favicon-32x32.png' }],
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon-32x32.png' }],
   ],
 
   bundler: viteBundler(),
   shouldPrefetch: false,
 
-  theme: plumeTheme(),
+  theme: plumeTheme({
+    changelog: true,
+
+    plugins: {
+      git: process.env.NODE_ENV === 'production'
+    }
+  })
 })

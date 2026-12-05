@@ -18,19 +18,20 @@ import navbar from './navbar'
  * @see https://theme-plume.vuejs.press/config/theme/
  */
 export default defineThemeConfig({
-  logo: 'https://theme-plume.vuejs.press/plume.png',
+  logo: '/images/logo.png',
 
   social: [
-    { icon: 'github', link: '/' },
+    { icon: 'github', link: 'https://github.com/peroxide486' },
+    { icon: 'bilibili', link: 'https://space.bilibili.com/676566905' },
   ],
 
   /**
    * @see https://theme-plume.vuejs.press/config/theme/#profile
    */
   profile: {
-    avatar: 'https://theme-plume.vuejs.press/plume.png',
-    name: 'My Vuepress Site',
-    description: '',
+    avatar: '/images/logo.png',
+    name: 'peroxide486',
+    description: '因为热爱, 所以喜爱',
   },
 
   navbar,
